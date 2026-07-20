@@ -1,0 +1,8 @@
+venv/              # folder rule — the whole virtual env, contents and all
+__pycache__/       # folder rule — Python's bytecode cache folder
+*.pyc              # wildcard — any compiled Python file, wherever it appears
+results.csv        # exact filename — your accumulating results log
+*.mp4              # wildcard — any test video you drop in samples/
+*.avi              # wildcard — same, different video format
+models/*.pt        # path-specific — only .pt files inside models/, nowhere else
+.vscode/           # folder rule — VS Code's local editor settings
